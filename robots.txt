@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://bull-industrial.github.io/bull-crm-mobile-v2-apk/sitemap.xml
