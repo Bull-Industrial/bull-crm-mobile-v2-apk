@@ -1,7 +1,7 @@
 {
-  "version": "1.2.18",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.18/bull-crm-mobile-v2-1.2.18.apk",
-  "sha256": "d00da7676182212646cf1029578cbe962135de372c59951bdbe8dbe35348a623",
-  "versionCode": 35,
-  "sizeBytes": 53974852
+  "version": "1.2.19",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.19/bull-crm-mobile-v2-1.2.19.apk",
+  "sha256": "d7ca4a360d98abaecce95650c4f5ab3b8fabfb053d682cca18094654b9769784",
+  "versionCode": 36,
+  "sizeBytes": 53993704
 }
