@@ -1,7 +1,146 @@
 {
-  "version": "1.2.27",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.27/bull-crm-mobile-v2-1.2.27.apk",
-  "sha256": "73488485c06eee7d83fb681fc4b9d7ee12e44c9756ef02cd2c0e00d0f0235ef9",
-  "versionCode": 44,
-  "sizeBytes": 54105124
+  "version": "1.2.28",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.28/bull-crm-mobile-v2-1.2.28.apk",
+  "sha256": "74cf08b08c8364ce534164a9037962e8780a7839a4015ee86eb7904558512af7",
+  "notes": "Atualização pedida dentro do app: ao abrir, o app verifica a versão publicada e avisa \"Nova versão disponível\" com as novidades e o botão Atualizar agora (baixa e instala por cima, sem desinstalar); Conta › Versões e atualizações mostra a versão instalada e o que mudou em cada versão",
+  "versionCode": 45,
+  "sizeBytes": 54109356,
+  "history": [
+    {
+      "version": "1.2.28",
+      "date": "2026-12-29",
+      "notes": "Atualização pedida dentro do app: ao abrir, o app verifica a versão publicada e avisa \"Nova versão disponível\" com as novidades e o botão Atualizar agora (baixa e instala por cima, sem desinstalar); Conta › Versões e atualizações mostra a versão instalada e o que mudou em cada versão"
+    },
+    {
+      "version": "1.2.27",
+      "date": "2026-12-29",
+      "notes": "Agenda como o calendário do celular: Ano, Mês, Semana e Dia na barra inferior, título 12 / 2026, semana começando no domingo, ponto nos dias com atividades e lista do dia abaixo da grade; no novo agendamento a empresa é opcional (sem empresa, a atividade vai sem contato), como na plataforma"
+    },
+    {
+      "version": "1.2.26",
+      "date": "2026-12-28",
+      "notes": "Agenda com calendário em visão Semana e Mês (semana de segunda a domingo), botão Hoje e indicador de dias com atividades; agendar abre o formulário com a data escolhida; criação igual à plataforma: contato opcional quando não há negócio e observação opcional (usa o título quando vazia)"
+    },
+    {
+      "version": "1.2.25",
+      "date": "2026-12-27",
+      "notes": "Início › Retornos: novo card Desfechos da semana com Concluídos, Reagendados e Ignorados (desde segunda-feira), atualizado ao responder um retorno; mostra retornos sem rota à parte; aparece só quando o CRM envia a contagem"
+    },
+    {
+      "version": "1.2.24",
+      "date": "2026-12-27",
+      "notes": "Retornos no Início: responde ao retorno direto do celular (Concluir, Reagendar com nova data e hora, ou Ignorar), com confirmação antes de gravar, botões travados durante o envio, rascunho preservado em caso de erro e lista e resumo atualizados; mostra a data reagendada e distingue Reagendado e Ignorado"
+    },
+    {
+      "version": "1.2.23",
+      "date": "2026-12-26",
+      "notes": "Retornos: Ligar e WhatsApp com o telefone do contato principal quando o CRM o envia (número validado pelo país do contato, só no toque, nunca gravado); resumo de Retornos no Início (Atrasados, Hoje e Próximos 7 dias); tocar em Atrasados abre a lista já filtrada"
+    },
+    {
+      "version": "1.2.22",
+      "date": "2026-12-25",
+      "notes": "Início: linha “Visitas da semana” no card Hoje (visitadas, sem contato, reagendadas e não visitadas, da segunda-feira até hoje, com detalhe por rota ao tocar) e seção “Retornos” (próximos 14 dias, com filtros Atrasados, Pendentes e Feitos, empresa, rota, data/hora e nota; Ligar e WhatsApp só no toque e com número válido)"
+    },
+    {
+      "version": "1.2.21",
+      "date": "",
+      "notes": "Filtros na Fila de hoje (Só com dívida e Por motivo: Dívida ativa, Sem visita recente, Nunca visitada), com contagem, WhatsApp e PDF incluindo os filtros; Registrar visita no detalhe da empresa (visita realizada, não realizada, sem contato ou reagendada) com o motivo da Fila e a Próxima melhor ação recalculados; e cache curto (60 s) do motivo da Fila, limpo ao sair"
+    },
+    {
+      "version": "1.2.20",
+      "date": "",
+      "notes": "Por que está na Fila: a fila de hoje e a Próxima melhor ação mostram o motivo de cada empresa vindo do CRM (Dívida ativa, Sem visita há N dias, Nunca visitada, Última visita não disponível ou Sem pendência agora), também no WhatsApp e no PDF; e “Cobertura” no detalhe da rota (7, 30 ou 90 dias): visitadas no período, sem visita no período, nunca visitadas e indisponível, sempre separadas"
+    },
+    {
+      "version": "1.2.19",
+      "date": "",
+      "notes": "Última visita honesta: quando o seu perfil não lê Rotas, o app mostra “última visita não disponível” em vez de “Nunca visitada” (Próxima melhor ação, fila de hoje, WhatsApp e PDF); alternador de ordem na fila (“Prioridade (padrão)” × “Mais tempo sem visita”); e agendar ligação, visita, reunião ou e-mail direto no detalhe da empresa (Agenda sem negócio), com contato pré-selecionado e validação de data/hora"
+    },
+    {
+      "version": "1.2.18",
+      "date": "",
+      "notes": "Próxima melhor ação completa no detalhe da empresa (usa a última visita do CRM: Visitar, Cobrar/pactuar, Visitar e cobrar ou Relacionamento, com “Última visita: dd/mm/aaaa” ou “Nunca visitada”), fila de hoje com “sem visita há N dias”/“nunca visitada” por empresa no WhatsApp e no PDF, e dívida ativa na moeda da empresa na lista e no detalhe de Clientes"
+    },
+    {
+      "version": "1.2.17",
+      "date": "",
+      "notes": "Fila de hoje com o valor da dívida ativa por empresa (e totais por moeda) e do recorte inteiro (todas as rotas com oportunidade), e “Próxima melhor ação” no detalhe da empresa (Visitar e cobrar, Visitar, Cobrar/pactuar ou Relacionamento, com o motivo e a regra)"
+    },
+    {
+      "version": "1.2.16",
+      "date": "",
+      "notes": "Sugerir fila de hoje no Radar (empresas sem visita recente e com dívida ativa, em ordem de prioridade, com Compartilhar no WhatsApp e PDF), Pulso da rota no detalhe (despesas atual × período anterior por moeda) e varredura automática de segredos no APK"
+    },
+    {
+      "version": "1.2.15",
+      "date": "",
+      "notes": "Comparativo com o período anterior no Resumo por categoria das Despesas (atual × anterior, variação ▲/▼ e %), Radar de oportunidade nas Rotas (empresas sem visita recente e com dívida ativa) e atalhos Ligar e WhatsApp no detalhe da empresa"
+    },
+    {
+      "version": "1.2.14",
+      "date": "",
+      "notes": "Resumo por categoria nas despesas (quantidade e total por categoria e por moeda, filtro de rota, botão Incluir no PDF/CSV) e assinatura do APK conferida automaticamente no CI"
+    },
+    {
+      "version": "1.2.13",
+      "date": "",
+      "notes": "Filtro Canceladas nas rotas e exportação Excel/PDF/CSV de Rotas e Despesas com o mesmo filtro, busca e ordem da tela (o cabeçalho mostra o filtro aplicado), e página de download sem links quebrados"
+    },
+    {
+      "version": "1.2.12",
+      "date": "",
+      "notes": "Ordenar as listas por Mais recentes / Nome A–Z e filtro de status/categoria aplicado no CRM (paginação, busca e ordenação consistentes), e página de download com versionCode, tamanho exato e link da organização"
+    },
+    {
+      "version": "1.2.11",
+      "date": "",
+      "notes": "Filtro por status nas rotas (Todas, Em andamento, Concluídas, Pendentes) e por status/categoria nas despesas, botão Imprimir/PDF do resumo do dia e app mais rápido (detalhe já preparado ao tocar, listas otimizadas)"
+    },
+    {
+      "version": "1.2.10",
+      "date": "",
+      "notes": "Listas (rotas, despesas, empresas) reabrem na hora por até 60 s, período lembrado em Rotas e Despesas (com Limpar) e compartilhamento do resumo do dia no WhatsApp"
+    },
+    {
+      "version": "1.2.9",
+      "date": "",
+      "notes": "Rotas e despesas em páginas (Carregar mais), mensagens de erro claras com Tentar novamente e resumo do dia no Início"
+    },
+    {
+      "version": "1.2.8",
+      "date": "",
+      "notes": "Empresas com carregar mais (paginação do CRM) e alternador Recentes/A–Z; rotas e despesas em ordem estável"
+    },
+    {
+      "version": "1.2.7",
+      "date": "",
+      "notes": "Atualização mais segura: o instalador só abre o APK depois de conferir o SHA-256 baixado (se não for possível conferir, o app avisa e manda baixar de novo)"
+    },
+    {
+      "version": "1.2.6",
+      "date": "",
+      "notes": "Exportação Excel/PDF/CSV do recorte pesquisado em Rotas e Despesas, contagem de resultados e botão de exportação bloqueado quando não há resultados"
+    },
+    {
+      "version": "1.2.5",
+      "date": "",
+      "notes": "Busca de rotas e despesas no servidor e ícone do app na página de download"
+    },
+    {
+      "version": "1.2.4",
+      "date": "",
+      "notes": "Exportação Excel e PDF (Empresas, Rotas, Despesas) com totais e filtros"
+    },
+    {
+      "version": "1.2.3",
+      "date": "",
+      "notes": "Busca de empresas no servidor e exportação CSV"
+    },
+    {
+      "version": "1.2.2",
+      "date": "",
+      "notes": "Grupos empresariais no app"
+    }
+  ]
 }
+
