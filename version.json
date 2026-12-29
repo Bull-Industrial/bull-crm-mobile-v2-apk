@@ -1,19 +1,24 @@
 {
-  "version": "1.2.29",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.29/bull-crm-mobile-v2-1.2.29.apk",
-  "sha256": "34eb8fe9a4a2b6e9895ad3b360db3b250c238cb35d39195717a99db14ae4e09f",
-  "notes": "Pedido do Dono: o atalho Agendar do Início abre a Agenda (calendário Ano, Mês, Semana e Dia); novo agendamento mais intuitivo: tipo em botões (Ligação, Reunião, Visita, E-mail), data com atalhos Hoje, Amanhã e próximos dias e horários rápidos ou seletor do Android, empresa e contato opcionais, e um resumo antes de tocar em Agendar",
-  "versionCode": 46,
-  "sizeBytes": 54352008,
+  "version": "1.2.30",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.30/bull-crm-mobile-v2-1.2.30.apk",
+  "sha256": "b5ed390392380770f947e934540f5d7ff035665adadecdb49d80eab100917826",
+  "notes": "Correção no novo agendamento: quando o CRM recusa ou falha ao salvar, a mensagem agora mostra o campo recusado e o código do erro (ex.: código INTERNAL_SERVER_ERROR · HTTP 500) para o suporte localizar a causa; seus dados continuam no formulário",
+  "versionCode": 47,
+  "sizeBytes": 54352812,
   "history": [
     {
-      "version": "1.2.29",
+      "version": "1.2.30",
       "date": "2026-12-29",
+      "notes": "Correção no novo agendamento: quando o CRM recusa ou falha ao salvar, a mensagem agora mostra o campo recusado e o código do erro (ex.: código INTERNAL_SERVER_ERROR · HTTP 500) para o suporte localizar a causa; seus dados continuam no formulário"
+    },
+    {
+      "version": "1.2.29",
+      "date": "",
       "notes": "Pedido do Dono: o atalho Agendar do Início abre a Agenda (calendário Ano, Mês, Semana e Dia); novo agendamento mais intuitivo: tipo em botões (Ligação, Reunião, Visita, E-mail), data com atalhos Hoje, Amanhã e próximos dias e horários rápidos ou seletor do Android, empresa e contato opcionais, e um resumo antes de tocar em Agendar"
     },
     {
       "version": "1.2.28",
-      "date": "",
+      "date": "2026-12-29",
       "notes": "Atualização pedida dentro do app: ao abrir, o app verifica a versão publicada e avisa \"Nova versão disponível\" com as novidades e o botão Atualizar agora (baixa e instala por cima, sem desinstalar); Conta › Versões e atualizações mostra a versão instalada e o que mudou em cada versão"
     },
     {
