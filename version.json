@@ -1,7 +1,9 @@
 {
   "version": "1.2.30",
+  "dateModified": "2026-12-29",
   "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.30/bull-crm-mobile-v2-1.2.30.apk",
   "sha256": "b5ed390392380770f947e934540f5d7ff035665adadecdb49d80eab100917826",
+  "certSha256": "7e3f26a15265dfe639041175af334a24798b4a7cf69e46c7d29ea471d7590e55",
   "notes": "Correção no novo agendamento: quando o CRM recusa ou falha ao salvar, a mensagem agora mostra o campo recusado e o código do erro (ex.: código INTERNAL_SERVER_ERROR · HTTP 500) para o suporte localizar a causa; seus dados continuam no formulário",
   "versionCode": 47,
   "sizeBytes": 54352812,
