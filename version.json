@@ -1,13 +1,18 @@
 {
-  "version": "1.2.30",
-  "dateModified": "2026-12-29",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.30/bull-crm-mobile-v2-1.2.30.apk",
-  "sha256": "b5ed390392380770f947e934540f5d7ff035665adadecdb49d80eab100917826",
+  "version": "1.2.31",
+  "dateModified": "2026-12-31",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.31/bull-crm-mobile-v2-1.2.31.apk",
+  "sha256": "9dc764c9835f8ba4324b67c5ccbbf97ec65c3d677f2fd05ca345091d6724d780",
   "certSha256": "7e3f26a15265dfe639041175af334a24798b4a7cf69e46c7d29ea471d7590e55",
-  "notes": "Correção no novo agendamento: quando o CRM recusa ou falha ao salvar, a mensagem agora mostra o campo recusado e o código do erro (ex.: código INTERNAL_SERVER_ERROR · HTTP 500) para o suporte localizar a causa; seus dados continuam no formulário",
-  "versionCode": 47,
-  "sizeBytes": 54352812,
+  "notes": "Novo agendamento mais acessível e seguro: cada campo tem nome para o leitor de tela (Tipo, Data, Hora, Título, Empresa/Contato e Observação), o aviso de erro é lido em voz alta e o foco vai ao campo com problema; o botão Agendar fica bloqueado durante o envio, sem agendar em dobro por toque duplo, e a mensagem com o código do erro continua quando o CRM recusa",
+  "versionCode": 48,
+  "sizeBytes": 54353044,
   "history": [
+    {
+      "version": "1.2.31",
+      "date": "2026-12-31",
+      "notes": "Novo agendamento mais acessível e seguro: cada campo tem nome para o leitor de tela (Tipo, Data, Hora, Título, Empresa/Contato e Observação), o aviso de erro é lido em voz alta e o foco vai ao campo com problema; o botão Agendar fica bloqueado durante o envio, sem agendar em dobro por toque duplo, e a mensagem com o código do erro continua quando o CRM recusa"
+    },
     {
       "version": "1.2.30",
       "date": "2026-12-29",
