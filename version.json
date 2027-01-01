@@ -1,16 +1,21 @@
 {
-  "version": "1.2.32",
+  "version": "1.2.33",
   "dateModified": "2027-01-01",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.32/bull-crm-mobile-v2-1.2.32.apk",
-  "sha256": "2473f55466cd1e5188ca364b471e580620cc2a3f7bbee6a4e9372aa081a6ec05",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.33/bull-crm-mobile-v2-1.2.33.apk",
+  "sha256": "269dac63e526828568ad2a281c7deb0241ab367d2e33c6b29d14795cf51198fe",
   "certSha256": "7e3f26a15265dfe639041175af334a24798b4a7cf69e46c7d29ea471d7590e55",
-  "notes": "Novo agendamento mais confiável: se o CRM não responder em 30 segundos, o app avisa “Sem resposta do CRM” para tentar de novo; sem internet no momento de agendar, avisa “Você está offline” e não envia nada (nada de agendar em dobro nem fila automática); seus dados continuam no formulário",
-  "versionCode": 49,
-  "sizeBytes": 54360128,
+  "notes": "Agendamento com diagnóstico: quando o CRM não responde em 30 segundos, o aparelho está sem internet ou você sai e volta ao app durante o envio, a mensagem diz “sem resposta do CRM” (não afirma que entrou nem que falhou) e oferece “Ver detalhes técnicos” — evento, tempo, rede e versão do app, sem seus dados — para copiar e mandar ao suporte; confira a Agenda do CRM antes de agendar de novo",
+  "versionCode": 50,
+  "sizeBytes": 54391948,
   "history": [
     {
-      "version": "1.2.32",
+      "version": "1.2.33",
       "date": "2027-01-01",
+      "notes": "Agendamento com diagnóstico: quando o CRM não responde em 30 segundos, o aparelho está sem internet ou você sai e volta ao app durante o envio, a mensagem diz “sem resposta do CRM” (não afirma que entrou nem que falhou) e oferece “Ver detalhes técnicos” — evento, tempo, rede e versão do app, sem seus dados — para copiar e mandar ao suporte; confira a Agenda do CRM antes de agendar de novo"
+    },
+    {
+      "version": "1.2.32",
+      "date": "",
       "notes": "Novo agendamento mais confiável: se o CRM não responder em 30 segundos, o app avisa “Sem resposta do CRM” para tentar de novo; sem internet no momento de agendar, avisa “Você está offline” e não envia nada (nada de agendar em dobro nem fila automática); seus dados continuam no formulário"
     },
     {
