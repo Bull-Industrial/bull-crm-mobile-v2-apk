@@ -1,16 +1,21 @@
 {
-  "version": "1.2.34",
+  "version": "1.2.35",
   "dateModified": "2027-01-02",
-  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.34/bull-crm-mobile-v2-1.2.34.apk",
-  "sha256": "c7c4b1e604b3d50fcc39b030c64f55e063c3bc8add4a81f3b8932f1e6287b465",
+  "apkUrl": "https://github.com/Bull-Industrial/bull-crm-mobile-v2-apk/releases/download/v1.2.35/bull-crm-mobile-v2-1.2.35.apk",
+  "sha256": "a12d1f310387341463528d2fa6e8d3ae8d1b3f846cfc615de571661356d3db9b",
   "certSha256": "7e3f26a15265dfe639041175af334a24798b4a7cf69e46c7d29ea471d7590e55",
-  "notes": "Telas mais fáceis com o leitor de tela do Android: botões só com ícone têm nome (ex.: “Abrir Funil”, “Ver todas as rotas”, “Anterior”, “Próximo”, “Ir para hoje”), títulos de seção são anunciados como títulos, cada empresa na Fila e cada retorno é lido de uma vez (nome, situação, data e dívida), avisos de lista vazia ou de erro são lidos em voz alta e os botões de filtro e setas ficaram maiores para tocar; os chips Atrasado/Pendente/Feito ganharam mais contraste",
-  "versionCode": 51,
-  "sizeBytes": 54395352,
+  "notes": "Dourado mais escuro e legível nos links e valores (ex.: “Tentar novamente”, “Ver todas as rotas”, contadores do Início) e nos chips de filtro da Fila, Retornos, Agenda e Novo agendamento; o contraste agora passa do mínimo de acessibilidade AA em todas as telas",
+  "versionCode": 52,
+  "sizeBytes": 54395328,
   "history": [
     {
-      "version": "1.2.34",
+      "version": "1.2.35",
       "date": "2027-01-02",
+      "notes": "Dourado mais escuro e legível nos links e valores (ex.: “Tentar novamente”, “Ver todas as rotas”, contadores do Início) e nos chips de filtro da Fila, Retornos, Agenda e Novo agendamento; o contraste agora passa do mínimo de acessibilidade AA em todas as telas"
+    },
+    {
+      "version": "1.2.34",
+      "date": "2027-01-01",
       "notes": "Telas mais fáceis com o leitor de tela do Android: botões só com ícone têm nome (ex.: “Abrir Funil”, “Ver todas as rotas”, “Anterior”, “Próximo”, “Ir para hoje”), títulos de seção são anunciados como títulos, cada empresa na Fila e cada retorno é lido de uma vez (nome, situação, data e dívida), avisos de lista vazia ou de erro são lidos em voz alta e os botões de filtro e setas ficaram maiores para tocar; os chips Atrasado/Pendente/Feito ganharam mais contraste"
     },
     {
